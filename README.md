@@ -1,6 +1,6 @@
 # Guía LoL 26.24
 
-Guía de campeones de League of Legends en español: 173 fichas con habilidades en video, combos, runas completas, objetos y counters. También explica el mapa, los dragones, la visión y el control de oleadas.
+Guía de campeones de League of Legends en español: 173 fichas con habilidades en video y explicadas con sus números, combos, runas completas, objetos y counters. También explica el mapa, los dragones, la visión y el control de oleadas.
 
 ![Pantalla de inicio de la guía](captura.jpg)
 
@@ -16,7 +16,7 @@ Windows puede mostrar un aviso porque el programa no tiene firma digital. Se nec
 
 ## Fuentes
 
-Datos de Riot Games, OP.GG y la wiki de League of Legends. Retratos de CommunityDragon. Videos de combos de OP.GG en YouTube.
+Datos de Riot Games, OP.GG y la wiki de League of Legends. Retratos y números de habilidades de CommunityDragon. Videos de combos de OP.GG en YouTube.
 
 Guía LoL fue creada bajo la política "Legal Jibber Jabber" de Riot Games usando recursos propiedad de Riot Games. Riot Games no respalda ni patrocina este proyecto.
 
